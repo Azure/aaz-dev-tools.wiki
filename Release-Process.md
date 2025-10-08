@@ -1,7 +1,7 @@
 ## Steps
 1. Update the version in `version.py`
 2. Update the changelog in `HISTORY.rst`
-3. If there are any changes related to codegen runtime in azure-cli-core, please update MIN_CLI_CORE_VERSION in `src/aaz_dev/utils/config.py`
+3. If there are any changes related to [codegen runtime](https://github.com/Azure/azure-cli/tree/dev/src/azure-cli-core/azure/cli/core/aaz) in azure-cli-core, please update MIN_CLI_CORE_VERSION in `src/aaz_dev/utils/config.py`
 4. Update the document version in `docs/_config.yml`
 5. Commit the above changes and create a pull request.
 6. After the pull request is merged, create a new tag with the latest commit which will trigger a workflow on GitHub Actions:
